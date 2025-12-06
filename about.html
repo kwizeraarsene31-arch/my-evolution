@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About — KWIZERA Aime Arsene</title>
+  <meta name="description" content="About me — KWIZERA Aime Arsene, student and aspiring developer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">KWIZERA Aime Arsene</a>
+      <button id="menuToggle" class="menu-toggle" aria-controls="navList" aria-expanded="false">☰</button>
+      <nav id="navList" class="primary-nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" aria-pressed="false">🌓</button>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="content-section">
+      <h1>About Me</h1>
+      <div class="about-grid">
+        <img src="https://i.postimg.cc/8ctHCyxK/1D3A5080.jpg" alt="Portrait of KWIZERA Aime Arsene" class="profile-photo about-photo" width="360" height="360">
+
+        <div class="about-text">
+          <p>I’m a student learning front-end development using HTML, CSS, and JavaScript. I’m passionate about building clean, responsive, and accessible web applications.</p>
+          <h3>Skills & Focus</h3>
+          <ul>
+            <li>Front-end development (HTML, CSS, JS)</li>
+            <li>Responsive & accessible design</li>
+            <li>Project-based learning & problem solving</li>
+          </ul>
+          <p>If you’d like to collaborate, mentor me, or give feedback — <a href="contact.html">get in touch</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="yearAbout"></span> KWIZERA Aime Arsene</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

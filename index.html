@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KWIZERA Aime Arsene — Home</title>
+  <meta name="description" content="Portfolio of KWIZERA Aime Arsene — aspiring software engineer.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">KWIZERA Aime Arsene</a>
+      <button id="menuToggle" class="menu-toggle" aria-controls="navList" aria-expanded="false" aria-label="Toggle menu">☰</button>
+      <nav id="navList" class="primary-nav">
+        <ul>
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="theme-toggle" aria-pressed="false" aria-label="Toggle theme">🌓</button>
+    </div>
+  </header>
+
+  <main class="container main">
+    <section class="hero">
+      <div class="hero-left">
+       <img src="https://i.postimg.cc/8ctHCyxK/1D3A5080.jpg" alt="Portrait of KWIZERA Aime Arsene" class="profile-photo" width="420" height="420">
+
+      </div>
+      <div class="hero-right">
+        <h1>Hello — I’m <span class="accent">KWIZERA Aime Arsene</span></h1>
+        <p class="lead">Aspiring software engineer. I build responsive web projects and keep learning and growing.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="projects.html">See Projects</a>
+          <a class="btn ghost" href="contact.html">Get in Touch</a>
+        </div>
+        <ul class="skill-chips" aria-hidden="true">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> KWIZERA Aime Arsene</p>
+      <nav class="footer-links">
+        <a href="https://github.com/" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
